@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="#2142BA"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="𝖔𝖓𝖊 𝖕𝖎𝖊𝖈𝖊 quiz 🏴‍☠️"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center_horizontal">
+
+    </TextView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#3E6BD5">
+
+        <TextView
+            android:id="@+id/Question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Question?"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center_horizontal">
+
+
+        </TextView>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="50dp">
+
+        </Space>
+
+        <TextView
+            android:id="@+id/Answer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center_horizontal">
+            
+        </TextView>
+        
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="30dp">
+
+        </Space>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            
+            <Button
+                android:id="@+id/AnsA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="Answer A"
+                android:textColor="#000000"
+                android:backgroundTint="#FFFFFF">
+
+            </Button>
+
+            <Button
+                android:id="@+id/AnsB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="Answer B"
+                android:textColor="#000000"
+                android:backgroundTint="#FFFFFF">
+
+            </Button>
+
+            <Button
+                android:id="@+id/AnsC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="Answer C"
+                android:textColor="#000000"
+                android:backgroundTint="#FFFFFF">
+
+            </Button>
+
+            <Button
+                android:id="@+id/AnsD"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="Answer D"
+                android:textColor="#000000"
+                android:backgroundTint="#FFFFFF">
+
+            </Button>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="20dp">
+
+            </Space>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/subM"
+                android:layout_margin="5dp"
+                android:text="Submit Button"
+                android:textColor="#000000"
+                android:backgroundTint="#FDC75F">
+
+            </Button>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/Hint"
+                android:layout_margin="5dp"
+                android:text="Hint"
+                android:textColor="#000000"
+                android:backgroundTint="#FDC75F">
+
+            </Button>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
